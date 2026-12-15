@@ -1,3 +1,4 @@
+import process from 'process';
 import { test, expect } from '../fixtures/pageFixtures';
 
 test.describe('Shopping Cart Tests', () => {
