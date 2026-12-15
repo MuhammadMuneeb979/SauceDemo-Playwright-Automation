@@ -206,3 +206,16 @@ test('example', async ({ loginPage, inventoryPage, cartPage }) => {
 | Prettier       | Code formatting                 |
 
 ---
+## Project Background
+
+This project is based on the original SauceDemo
+automation framework by thsamit.
+
+I am extending this framework as part of my
+Playwright and TypeScript automation practice.
+
+## My Contributions
+
+- Updated project dependencies.
+- Enhanced existing automation scripts.
+- Maintaining and extending test coverage.
